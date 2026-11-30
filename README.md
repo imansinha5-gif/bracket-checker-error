@@ -17,7 +17,7 @@ A small Python project that uses a **stack** to check whether brackets such as `
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/bracket-checker.git
+git clone https://github.com/imansinha5-gif/bracket-checker.git
 cd bracket-checker
 
 python -m bracket_checker "({[]})"
